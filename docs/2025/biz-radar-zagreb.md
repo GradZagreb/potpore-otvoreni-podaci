@@ -1,7 +1,7 @@
 # Biz Radar Zagreb (StuAsistent)
 
 !!! info inline end "Poveznica"
-[https://www.bizradar.hr/](https://www.bizradar.hr/)
+    [https://www.bizradar.hr/](https://www.bizradar.hr/)
 
 StuAsistent je izradio platformu za poduzetnike Biz Radar Zagreb. Platforma
 korisnicima pomaže da dobiju bolji pristup informacijama i lakši uvid u analizu
@@ -13,4 +13,4 @@ poreza, doprinosa i točaka pokrića lokacija.
 
 Više informacija možete pronaći na njihovoj [stranici](https://www.bizradar.hr/o-nama).
 
-![Prikaz interaktivne karte sa mogučnostima sa strane.](./../assets/images/biz-radar.png)
+![Prikaz interaktivne karte sa mogućnostima sa strane.](./../assets/images/biz-radar.png)

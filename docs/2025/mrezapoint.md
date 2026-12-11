@@ -1,7 +1,7 @@
-# MREŽAPOINT (Mreža mladih hrvatske)
+# MREŽAPOINT (Mreža mladih Hrvatske)
 
 !!! info inline end "Poveznica"
-[https://mrezapoint.mmh.hr](https://mrezapoint.mmh.hr)
+    [https://mrezapoint.mmh.hr](https://mrezapoint.mmh.hr)
 
 Mreža mladih Hrvatske izradila je digitalnu info-platformu MREŽAPOiNT, čiji je
 glavni cilj produkcija i objava informativnih i edukativnih sadržaja za mlade.
