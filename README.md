@@ -1,4 +1,4 @@
-# idx-potpore-otvoreni-podaci
+# potpore-otvoreni-podaci
 
 [Web stranica](https://gradzagreb.github.io/potpore-otvoreni-podaci/) s
 kazalom projekata koji su dobili potpore za projekte temeljene na otvorenim
